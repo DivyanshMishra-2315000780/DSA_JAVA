@@ -1,0 +1,32 @@
+package Pattern_Printing;
+
+import java.util.Scanner;
+
+public class Patteren_24 {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner (System.in);
+        int n = sc.nextInt();
+        int row =1;
+        int space = n-1;
+        int star = 1;
+        while(row<=n){
+            int i = 1;
+            while (space >= i){
+                System.out.print("  ");
+                i++;
+            }
+            int j = 1 ;
+            int val = row;
+            while (star >= j){
+                System.out.print(val+" ");
+                j++;
+            }
+            row++;
+            star += 2;
+            space --;
+
+
+            System.out.println();
+        }
+    }
+}
